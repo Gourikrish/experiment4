@@ -1,0 +1,113 @@
+/* Background image for landing page */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("https://community.nasscom.in/sites/default/files/styles/560_x_350/public/media/images/Untitled%20design%20%2851%29.jpg.webp?itok=z61BDoRL");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+/* Fixed horizontal navigation bar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(67, 114, 123, 0.8);
+  color: rgb(242, 246, 15);
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  z-index: 1000;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  border-radius: 50px;
+  
+}
+
+.title {
+  flex-grow: 1;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.navbar ul li {
+  margin: 0 15px;
+}
+
+.navbar ul li a {
+  color: rgb(250, 220, 156);
+  text-decoration: none;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+/* Pseudo classes: hover */
+.navbar ul li a:hover {
+  background-color: #555;
+  border-radius: 5px;
+}
+
+/* Landing section */
+.landing {
+  margin-top: 100px;
+  text-align: center;
+  color: rgb(4, 52, 155);
+  padding: 100px 20px;
+}
+
+/* Login Form with relative position */
+.login-form {
+  width: 300px;
+  margin: 50px auto;
+  background-color: rgba(211, 230, 234, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0px 0px 10px 2px rgba(0,0,0,0.3);
+}
+
+/* Input form styling with box shadow and rounded corners */
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  box-shadow: inset 0px 0px 5px rgba(0,0,0,0.1);
+}
+
+/* Pseudo class: focus */
+.login-form input:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0px 0px 8px #007BFF;
+  
+}
+
+/* Button styling */
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007BFF;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Pseudo class: hover */
+.login-form button:hover {
+  background-color: #0056b3;
+}
